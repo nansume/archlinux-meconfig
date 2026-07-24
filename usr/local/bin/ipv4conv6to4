@@ -1,9 +1,14 @@
 #!/bin/sh
+# -------------------------------------------------
+# File: /bin/ipv4conv6to4 0755 root:root
+# -------------------------------------------------
 # Copyright (C) 2022-2024 Artjom Slepnjov, Shellgen
 # License GPLv3: GNU GPL version 3 only
 # http://www.gnu.org/licenses/gpl-3.0.html
+# -------------------------------------------------
 # Usage: ipv4conv6to4 {my-ipv4-addr}
 # Date: 2024-01-03 10:00 UTC - last change
+# -------------------------------------------------
 
 # $1=IP4EXT $2=end-addr6-generic
 set ${1:?required - public ipv4 address... empty}

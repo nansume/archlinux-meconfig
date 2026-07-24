@@ -1,8 +1,11 @@
 #!/bin/sh
+# --------------------------------------------
+# File: /bin/get-netdev 0755 root:root
+# --------------------------------------------
 # Copyright (C) 2023 Artjom Slepnjov, Shellgen
 # License GPLv3: GNU GPL version 3 only
 # http://www.gnu.org/licenses/gpl-3.0.html
-
+# --------------------------------------------
 
 IFS="$(printf '\n\t')"; IFS=${IFS%?}
 
