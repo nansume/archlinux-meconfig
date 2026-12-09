@@ -1,0 +1,87 @@
+$ - user
+% - root
+=================================================================================
+
+ $ elinks -default-mime-type text/plain http://ee.shellgen.mooo.com/archlinux_install.text
+
+ % ntfs-3g -nio noexec,noatime,nodev,uid=1000,gid=1000,dmask=022,fmask=133,allow_other,users,ro /dev/sdb1 /mnt/sdb1/
+
+==========================================
+=       Warning, not to confuse          =
+========================================== 
+===== source * isofile == destination * usbdisk ======
+======================================================
+ % ls -l /dev/disk/by-id/usb-*
+ % lsblk
+ % wget http://mirror.yandex.ru/archlinux/iso/2023.09.01/archlinux-2023.09.01-x86_64.iso
+ % wget http://ftp.acc.umu.se/mirror/archlinux/iso/2023.09.01/sha256sums.txt
+ % cat sha256sums.txt
+ % sha256sum < path/to/archlinux-version-x86_64.iso
+ % cat path/to/archlinux-version-x86_64.iso > /dev/disk/by-id/usb-My_flash_drive
+======================================================
+
+
+======================================================================================================
+==          create new disk (old disk destroy) - no swap, no table, boot through blocklist          ==
+======================================================================================================
+ $ cat /proc/partitions                                                                              
+ % DISK=nvme0n1
+
+ % mke2fs -t ext4 -b 4096 -L rootfs /dev/${DISK}
+ % parted /dev/${DISK} print
+
+ % mkdir /mnt/${DISK}/
+ % mount -t ext4 /dev/${DISK} /mnt/${DISK}/
+========================================================================================================
+
+
+==========================================
+=               Bootstrap                =
+==========================================
+ % CHROOT=/mnt/${DISK}
+
+ % pacstrap -K ${CHROOT} base linux linux-firmware
+ % genfstab ${CHROOT} >> ${CHROOT}/etc/fstab
+
+ % arch-chroot ${CHROOT}
+====================================================
+
+
+==========================================
+=                Chroot                  =
+==========================================
+ % ln -sf /usr/share/zoneinfo/Region/City /etc/localtime
+ % hwclock --systohc
+==========================
+ % nano /etc/locale.gen
+en_US.UTF-8 UTF-8
+==========================
+ % locale-gen
+==========================
+ % nano /etc/locale.conf
+LANG=en_US.UTF-8
+==========================
+ % nano /etc/fstab
+/dev/nvme0n1 / ext4 rw,noatime 0 0
+==========================
+ % passwd
+ % useradd -m -G users,wheel,audio,video,games -s /bin/sh livecd
+ % passwd livecd
+ % exit
+====================================================
+
+
+=============================================================================
+= The skip, only in case errors may be use  -  Install Boot                 =
+=============================================================================
+ % grub-install --no-bootsector --compress=xz --boot-directory=/mnt/${DISK}/boot --target=i386-pc --disk-module=biosdisk
+--force /dev/${DISK}
+
+ % nano /boot/grub/grub.cfg
+====================================================
+
+
+ % cd /
+ % umount -R ${CHROOT}/
+ % cat /proc/mounts
+ % reboot

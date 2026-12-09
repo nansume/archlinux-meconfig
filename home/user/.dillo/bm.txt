@@ -1,0 +1,27 @@
+:s0: Unclassified
+:s1: Engine Search
+:s2: Unix-Like
+:s3: Web Tools
+s0 https://aur.archlinux.org/packages AUR (en) - Packages
+s0 https://aur.archlinux.org/packages?O=0&SeB=nd&K=pipes&outdated=&SB=p&SO=d&PP=50 AUR (en) - Packages
+s0 https://wiki.archlinux.org/title/Ccache ccache - ArchWiki
+s0 https://www.dictinfo.com/ Dictionary info
+s0 https://bbs.archlinux.org/viewtopic.php?id=154278 And how change agetty for mingetty now? [Solved] / Applications & Desktop Environments / Arch Linux Forums
+s0 https://linuxblog.io/replacing-getty-ngetty-debian/ Replacing getty with ngetty on Debian | LinuxBlog.io
+s0 https://wiki.archlinux.org/title/Getty getty - ArchWiki
+s0 https://github.com/systemd/zram-generator/blob/main/zram-generator.conf.example zram-generator/zram-generator.conf.example at main · systemd/zram-generator · GitHub
+s0 https://manpages.debian.org/testing/systemd-zram-generator/zram-generator.8.en.html zram-generator(8) — systemd-zram-generator — Debian testing — Debian Manpages
+s0 https://documentation.suse.com/sles/16.1/html/SLES-zram/ Installation, Configuration and Management of zram on SLES | SUSE Linux Enterprise Server 16.1
+s0 https://bbs.archlinux.org/viewtopic.php?id=144119 [SOLVED]Run startx after login? / Newbie Corner / Arch Linux Forums
+s0 https://wiki.archlinux.org/title/GRUB GRUB - ArchWiki
+s0 https://systemd.io/PREDICTABLE_INTERFACE_NAMES/ Predictable Network Interface Names
+s0 https://wiki.archlinux.org/title/Network_configuration#Revert_to_traditional_interface_names Network configuration - ArchWiki
+s1 https://lite.duckduckgo.com/html/ DuckDuckGo HTML: Private Search Without JavaScript
+s2 https://aur.archlinux.org/packages/daemontools-encore AUR (en) - daemontools-encore
+s2 https://www.man7.org/linux/man-pages/man1/tmux.1.html tmux(1) - Linux manual page
+s2 https://pkgbuild.com/~alad/aurutils_3.html aurutils 3.0
+s3 https://myip.dk/api/raw-ip https://myip.dk/api/raw-ip
+s3 https://geekflare.com/guides/latest-browser-user-agents/ Latest Browser User Agents (Oct 2026)
+s3 https://microlink.io/user-agents The latest User Agent list (2026) — Microlink
+s3 https://raw.githubusercontent.com/jnrbsn/user-agents/main/user-agents.json https://raw.githubusercontent.com/jnrbsn/user-agents/main/user-agents.json
+s3 https://github.com/jnrbsn/user-agents GitHub - jnrbsn/user-agents: Latest user agent strings for major browsers and OSs; checks for updates daily · GitHub

@@ -1,0 +1,11 @@
+
+## Local Mirror Repo
+Server = file:///srv/archlinux-repo/$repo/os/$arch
+
+## Finland
+#Server = https://mirror.wuki.li/archlinux/$repo/os/$arch
+#Server = https://arch.yhtez.xyz/$repo/os/$arch
+
+## France
+#Server = https://mirror.bakertelekom.fr/Arch/$repo/os/$arch
+#Server = https://fr.mirrors.cicku.me/archlinux/$repo/os/$arch

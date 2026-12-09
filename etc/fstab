@@ -1,0 +1,9 @@
+# Static information about the filesystems.
+# See fstab(5) for details.
+
+# <file system> <dir> <type> <options> <dump> <pass>
+# /dev/sda2
+UUID=0373ed3e-8d0a-4db0-b50a-4e2e82abaec6	/         	ext4      	rw,noatime	0 1
+
+#/dev/zram1	/home/penguin/.cache/ccache		ext4		rw,nosuid,nodev,noatime	0 0
+#/dev/zram1	/var/tmp				ext4		rw,nosuid,nodev,noatime,noauto	0 0

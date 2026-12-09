@@ -1,0 +1,4 @@
+#AURDEST=/home/custompkgs
+#AUR_PACMAN_AUTH=sudo --askpass
+#AUR_PAGER=ranger
+AUR_REPO=local-aur

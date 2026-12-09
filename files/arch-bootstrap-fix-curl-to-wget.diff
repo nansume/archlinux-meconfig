@@ -1,0 +1,26 @@
+Author: Artem Slepnev "Shellgen"
+Description: replace curl
+Date: 2018-11-16 05:14 UTC
+==============================================================
+--- a/sbin/arch-bootstrap.sh
++++ b/sbin/arch-bootstrap.sh
+@@ -44,16 +44,16 @@
+ }
+
+ fetch() {
+-  curl -L -s "$@"
++  wget -qO- --max-redirect=3 "$@"
+ }
+
+ fetch_file() {
+   local FILEPATH=$1
+   shift
+   if [[ -e "$FILEPATH" ]]; then
+-    curl -L -z "$FILEPATH" -o "$FILEPATH" "$@"
++    wget -N --max-redirect=1 "$@" -O "$FILEPATH"
+   else
+-    curl -L -o "$FILEPATH" "$@"
++    wget --max-redirect=1 "$@" -O "$FILEPATH"
+   fi
+ }
+ 

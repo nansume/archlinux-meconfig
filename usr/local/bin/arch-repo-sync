@@ -1,0 +1,11 @@
+#!/bin/sh
+
+#file:///srv/archlinux-repo/$repo/os/$arch
+
+[ x"${USER}" != x'root' ] || exit
+
+mkdir -p -m 0755 /srv/archlinux-repo/core/os/x86_64/ /srv/archlinux-repo/extra/os/x86_64/ /srv/archlinux-repo/multilib/os/x86_64/
+
+lftp -e 'mirror -e /archlinux/core/os/x86_64/ /srv/archlinux-repo/core/os/x86_64/; bye;' https://mirror.neuf.no
+lftp -e 'mirror -e /archlinux/extra/os/x86_64/ /srv/archlinux-repo/extra/os/x86_64/; bye;' https://mirror.neuf.no
+lftp -e 'mirror -e /archlinux/multilib/os/x86_64/ /srv/archlinux-repo/multilib/os/x86_64/; bye;' https://mirror.neuf.no

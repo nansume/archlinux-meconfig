@@ -1,0 +1,10 @@
+defaults {
+  editor=nano
+  github-default-account=my-github-account
+}
+
+my-github-account {
+  token=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  account=your-login
+  forge-type=github
+}

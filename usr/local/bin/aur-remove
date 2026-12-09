@@ -1,0 +1,17 @@
+#!/bin/sh
+# Usage: aur-remove PKGNAME
+
+# aur-remove - remove listed packages from all local repositories
+
+if [ "$#" -eq 0 ]; then
+  printf 'usage: aur remove package [package ...]\n' >&2
+  exit 1
+fi
+
+aur repo --list-path | head -n1 | while read -r repo_path; do
+  #sudo pacman --noconfirm -R "$@"
+  repo-remove "$repo_path" "$@"
+  paccache -c "${repo_path%/*}" -rvk0 "$@"
+  cd "${HOME}/.cache/aurutils/sync/" || exit
+  { test -n "${1}" && test -d "${1}"; } && rm -v -r -- "$@"
+done

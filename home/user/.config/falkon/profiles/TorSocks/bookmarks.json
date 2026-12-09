@@ -1,0 +1,224 @@
+{
+    "roots": {
+        "bookmark_bar": {
+            "children": [
+            ],
+            "description": "Bookmarks located in Bookmarks Toolbar",
+            "expanded": true,
+            "expanded_sidebar": true,
+            "name": "Bookmarks Toolbar",
+            "type": "folder"
+        },
+        "bookmark_menu": {
+            "children": [
+                {
+                    "description": "",
+                    "keyword": "falkon",
+                    "name": "Falkon",
+                    "type": "url",
+                    "url": "https://www.falkon.org/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Falkon Store",
+                    "type": "url",
+                    "url": "https://store.falkon.org/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "kde",
+                    "name": "KDE Community",
+                    "type": "url",
+                    "url": "https://www.kde.org/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "KDE Planet",
+                    "type": "url",
+                    "url": "https://planet.kde.org/",
+                    "visit_count": 0
+                }
+            ],
+            "description": "Bookmarks located in Bookmarks Menu",
+            "expanded": true,
+            "expanded_sidebar": true,
+            "name": "Bookmarks Menu",
+            "type": "folder"
+        },
+        "other": {
+            "children": [
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "japantoday.com",
+                    "type": "url",
+                    "url": "https://japantoday.com/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Check your IP address | MyIP.com",
+                    "type": "url",
+                    "url": "https://www.myip.com/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "What Is My IP Address? (IPv4 & IPv6) - Show My IP",
+                    "type": "url",
+                    "url": "https://www.showmyip.com/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Naxiang SZNX LAN 100M",
+                    "type": "url",
+                    "url": "https://www.linux-hardware.org/?id=usb:35b5-3500",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Offline installation - ArchWiki",
+                    "type": "url",
+                    "url": "https://wiki.archlinux.org/title/Offline_installation",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Local repository with AUR packages (Arch Linux)",
+                    "type": "url",
+                    "url": "https://blog.desdelinux.net/en/local-repository-with-aur-arch-linux-packages/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Manually Install AUR Packages on Arch-Based Systems",
+                    "type": "url",
+                    "url": "https://linuxtldr.com/arch-aur-manual-install-guide/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "PKGBUILD - aur.git - AUR Package Repositories",
+                    "type": "url",
+                    "url": "https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=local-aur",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "zramctl(8) — Arch manual pages",
+                    "type": "url",
+                    "url": "https://man.archlinux.org/man/zramctl.8",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "zramctl Command Line in Linux - Linux Expert",
+                    "type": "url",
+                    "url": "https://www.linuxoperatingsystem.net/zramctl-command-line-in-linux/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Arch Linux — local caching repository and AUR build server | Cavelab",
+                    "type": "url",
+                    "url": "https://www.cavelab.dev/posts/arch-linux-local-repo/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "FSMaxB/lfs-me: Linux From Scratch made more easy. A simple, package manager for LFS heavily inspired by Archlinux - GitHub",
+                    "type": "url",
+                    "url": "https://github.com/FSMaxB/lfs-me",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "How to Fix NASM Segfault: Symbol `printf' Causes R_X86_64_PC32 Relocation Overflow Error — FunWithLinux.net",
+                    "type": "url",
+                    "url": "https://www.funwithlinux.net/blog/nasm-symbol-printf-causes-overflow-in-r-x86-64-pc32-relocation/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "0003 Updates to build flags • Arch Linux RFCs",
+                    "type": "url",
+                    "url": "https://rfc.archlinux.page/0003-buildflags/",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Preprocessor Options (Using the GNU Compiler Collection (GCC))",
+                    "type": "url",
+                    "url": "https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "Code Gen Options (Using the GNU Compiler Collection (GCC))",
+                    "type": "url",
+                    "url": "https://gcc.gnu.org/onlinedocs/gcc/Code-Gen-Options.html",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "How to Use Makepkg on Arch Linux Complete Guide | Vultr Docs",
+                    "type": "url",
+                    "url": "https://docs.vultr.com/using-makepkg-on-arch-linux",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "aurutils 3.0",
+                    "type": "url",
+                    "url": "https://pkgbuild.com/~alad/aurutils_3.html",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "makepkg.conf(5) — Arch manual pages",
+                    "type": "url",
+                    "url": "https://man.archlinux.org/man/makepkg.conf.5.en",
+                    "visit_count": 0
+                },
+                {
+                    "description": "",
+                    "keyword": "",
+                    "name": "makepkg.conf(5) — Arch manual pages",
+                    "type": "url",
+                    "url": "https://man.archlinux.org/man/makepkg.conf.5",
+                    "visit_count": 0
+                }
+            ],
+            "description": "All other bookmarks",
+            "expanded": true,
+            "expanded_sidebar": true,
+            "name": "Unsorted Bookmarks",
+            "type": "folder"
+        }
+    },
+    "version": 1
+}

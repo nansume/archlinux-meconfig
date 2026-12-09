@@ -1,0 +1,27 @@
+! /root/.Xresources
+! /home/<user>/.Xresources
+! Date: 2019-05-21 01:00 UTC - last change
+
+!Xft.antialias:   0
+!Xft.autohint:    0
+!Xft.hinting:     1
+!Xft.hintstyle:   hintfull
+Xft.lcdfilter:   lcdlight
+!Xft.rgba:        rgb
+
+URxvt.foreground:  black
+URxvt.background:  white
+URxvt.cursorColor: black
+
+URxvt.scrollBar:   false
+
+URxvt*scrollTtyOutput:   false
+URxvt*scrollWithBuffer:  true
+URxvt*scrollTtyKeypress: true
+
+! URxvt.font: xft:DejaVu Sans Mono:bold:size=16
+URxvt.font: xft:Terminus:bold:size=16
+! URxvt.letterSpace:    -1
+! URxvt.borderless:     false
+! URxvt.internalBorder: 1
+! URxvt.externalBorder: 0
